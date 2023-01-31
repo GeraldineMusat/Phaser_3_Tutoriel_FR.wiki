@@ -1,7 +1,3 @@
-# Etape 3
-
-## Construction du monde
-
 En réalité, `this.add.image` crée un nouvel objet image dans le jeu et l'ajoute à la liste d'affichage de la scène en cours. C'est dans cette liste que se trouvent tous vos objets de jeu. Vous pouvez placer l'image n'importe où et Phaser n'y verra aucun inconvénient. Bien sûr, si elle se trouve en dehors de la région 0x0 à 800x600, vous ne la verrez pas visuellement, car elle sera " hors écran ", mais elle existera toujours dans la scène.
 
 La scène elle-même n'a pas de taille fixe et s'étend à l'infini dans toutes les directions. Le système de caméra contrôle votre vue dans la scène et vous pouvez déplacer et zoomer la caméra active selon vos besoins.
