@@ -1,5 +1,3 @@
-# Score
-
 Nous allons ajouter deux touches finales à notre jeu : un ennemi à éviter qui peut tuer le joueur, et un score lorsque vous collectez les étoiles. Tout d'abord, le score.
 
 Pour ce faire, nous allons utiliser un objet de jeu texte. Ici, nous créons deux nouvelles variables, une pour contenir le score réel et l'objet texte lui-même :
