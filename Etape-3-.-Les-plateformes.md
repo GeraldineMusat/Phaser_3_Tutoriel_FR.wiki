@@ -1,5 +1,3 @@
-# Etape 4
-
 ## Les plate-formes
 
 Nous venons d'ajouter un tas de code à notre fonction de création `create` qui mérite une explication plus détaillée. D'abord, cette partie :
