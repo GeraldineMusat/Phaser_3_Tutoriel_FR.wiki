@@ -1,5 +1,3 @@
-# Partie 6
-
 Lorsqu'un sprite physique est créé, on lui attribue une propriété `body`, qui est une référence à son corps physique Arcade. Cela représente le sprite en tant que corps physique dans le jeu. L'objet `body` possède de nombreuses propriétés et méthodes avec lesquelles nous pouvons jouer.
 
 Par exemple, pour simuler les effets de la gravité sur un sprite, il suffit d'écrire :
