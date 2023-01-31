@@ -1,5 +1,3 @@
-# Mechantes bombes!
-
 Afin de compléter notre jeu, il est temps d'ajouter quelques méchants !
 
 L'idée est la suivante : Lorsque vous collectez toutes les étoiles la première fois, une bombe rebondissante est libérée. 
