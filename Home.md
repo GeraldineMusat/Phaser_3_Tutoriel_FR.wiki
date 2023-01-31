@@ -10,6 +10,6 @@ JavaScript est un langage de programmation de scripts principalement employé da
 ## Avant de commencer:
 - Installer Visual Studio Code : https://code.visualstudio.com/
 - Installer dans Visual Studio Code l'extension : "Live Server"
-- Telecharger le dossier "Phaser_3_Projet" depuis ce GitHub sur votre oridnateur
+- Telecharger le dossier "Phaser_3_Projet" depuis ce GitHub sur votre oridnateur : https://github.com/GeraldineMusat/Phaser_3_Tutoriel_FR
 - Ouvrir le dossier "Phaser_3_Projet" dans Visual Studio Code, c'est dans ce projet que vous aller creer votre jeu :)
 - Maintenant vous pouvez commencer à coder en suivant les 10 etapes du tutoriel ;) 
