@@ -1,5 +1,3 @@
-# Etape 5
-
 ## Ready Player One
 
 Nous avons de belles plateformes, mais personne pour sauter dessus.. Rectifions cela!
@@ -47,9 +45,9 @@ Cela crée un nouveau sprite appelé `player`, positionné à 100 x 450 pixels. 
 Après avoir créé le sprite, on lui a attribué une légère valeur de rebond de 0,2. Cela signifie que lorsqu'il atterrit après avoir sauté, il rebondit légèrement. Le sprite est ensuite configuré pour entrer en collision avec les limites du monde. Les limites, par défaut, sont à l'extérieur des dimensions du jeu. Comme nous avons réglé le jeu sur 800 x 600, le joueur ne pourra pas courir en dehors de cette zone. Cela empêchera le joueur de courir sur les bords de l'écran ou de sauter par le haut.
 
 
-### Animations 
+## Animations 
 
-Si vous jetez un coup d'œil à la fonction de prechargement `preload`, vous verrez que `dude` a été chargé en tant que feuille de sprite et non en tant qu'image. C'est parce qu'il contient des images d'animation.
+Si vous jetez un coup d'œil à la fonction de pré chargement `preload`, vous verrez que `dude` a été chargé en tant que feuille de sprite et non en tant qu'image. C'est parce qu'il contient des images d'animation.
 
 Il y a 9 images au total, 4 pour courir à gauche, 1 pour faire face à la caméra et 4 pour courir à droite.
 
@@ -64,4 +62,4 @@ Nous définissons deux animations appelées gauche `left` et droite `right`. Voi
     
 L'animation gauche `left` utilise les images 0, 1, 2 et 3 et fonctionne à 10 images par seconde. La valeur `repeat: -1` indique à l'animation de tourner en boucle.
 
-On fait la meme chose pour courrir a droite `right` et pareil pour `turn`.
+On fait la même chose pour courrir a droite `right` et pareil pour `turn`.
