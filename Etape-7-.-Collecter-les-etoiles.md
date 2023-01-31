@@ -1,5 +1,3 @@
-# Stars!
-
 Il est temps de donner un but à notre petit jeu. Laissons tomber un peu d'étoiles dans la scène du jeu et laissons le joueur les collecter. Pour cela, nous allons créer un nouveau groupe appelé `stars` et le remplir. Dans notre fonction de création `create`, nous ajoutons le code suivant :
 
     stars = this.physics.add.group({
