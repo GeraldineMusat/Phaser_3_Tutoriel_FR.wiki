@@ -1,5 +1,3 @@
-# Etape 2
-
 ## Chargement des ressources
 
 Chargeons les ressources dont nous avons besoin pour notre jeu! 
